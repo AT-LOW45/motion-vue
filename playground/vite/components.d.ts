@@ -10,5 +10,6 @@ declare module 'vue' {
     AnimatePresence: typeof import('motion-v')['AnimatePresence']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
+    WrappedReorderRow: typeof import('./src/components/WrappedReorderRow.vue')['default']
   }
 }
