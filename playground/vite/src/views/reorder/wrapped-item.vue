@@ -12,7 +12,6 @@ const wrapped = ref([0, 1, 2, 3, 4, 5])
 <template>
   <div
     class="p-8 flex gap-16"
-    style="color: black !important;"
   >
     <div>
       <h2 class="text-xl font-bold mb-1">
@@ -28,6 +27,7 @@ const wrapped = ref([0, 1, 2, 3, 4, 5])
       <Reorder.Group
         v-model:values="direct"
         class="space-y-2 w-64"
+        style="color: black !important;"
       >
         <Reorder.Item
           v-for="item in direct"
@@ -56,6 +56,7 @@ const wrapped = ref([0, 1, 2, 3, 4, 5])
       <Reorder.Group
         v-model:values="wrapped"
         class="space-y-2 w-64"
+        style="color: black !important;"
       >
         <WrappedReorderRow
           v-for="item in wrapped"
